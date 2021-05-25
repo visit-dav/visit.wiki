@@ -2,10 +2,10 @@ The VisIt project will soon be replacing our email support services with [GitHub
 
 Upcoming important changes and dates for ALL users (any email list of the form visit-xxx@elist.ornl.gov):
 
-* Now: Begin using [GitHub Discussions](https://github.com/visit-dav/visit/discussions) (categories listed below). If you don’t already have a GitHub account, [please get one](https://github.com/join?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F&source=header-home). They are free.
-* Jun 1, 2021: New posts will still be handled by the VisIt team but will begin auto-responding with this notice.
-* July 31, 2021: Posts after this date will be ignored by the VisIt team and will only auto-respond with this notice.
-* December 31, 2021: various email lists will be completely removed from service.
+* **Now**: Begin using [GitHub Discussions](https://github.com/visit-dav/visit/discussions) (categories listed below). If you don’t already have a GitHub account, [please get one](https://github.com/join?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F&source=header-home). They are free.
+* **June 1, 2021**: New posts will still be handled by the VisIt team but will begin auto-responding with this notice.
+* **July 31, 2021**: Posts after this date will be ignored by the VisIt team and will only auto-respond with this notice.
+* **December 31, 2021**: various email lists will be completely removed from service.
 
 While a few LLNL, SciDAC or ASC users may require a method of contact other than GitHub Discussions, our historical experience indicates such situations will be extremely rare and when and if they arise will be handled on a case by case basis.
 
