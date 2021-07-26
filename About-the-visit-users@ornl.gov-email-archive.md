@@ -3,4 +3,4 @@
 - Attachments did not make it
 - Long bodies were truncated to <20,000 characters
 - Message formatting lost
-- 
+- You can *browse* but all pages are locked to new comments
