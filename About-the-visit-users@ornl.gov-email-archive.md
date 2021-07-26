@@ -1,6 +1,8 @@
-- They will all appear as having been entered by the GitHub user who performed the import.
+- They will all appear as having been entered by the GitHub user who performed the import
 - Refer to **Date** and **From** lines for origination information
 - Long bodies were truncated to < 20,000 characters
 - Original message formatting was lost including embedded links
 - Attachments were lost
 - Content can be discovered, searched and browsed but all discussions are locked to new comments
+- GitHub will show No "answers" are indicated
+- No other participants
