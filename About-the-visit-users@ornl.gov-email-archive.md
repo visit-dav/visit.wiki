@@ -1,6 +1,6 @@
 - They will all appear as having been entered by the GitHub user who performed the import.
 - Refer to **Date** and **From** lines for origination information
-- Attachments did not make it
-- Long bodies were truncated to <20,000 characters
-- Message formatting lost
-- You can *browse* but all pages are locked to new comments
+- Long bodies were truncated to < 20,000 characters
+- Original message formatting was lost including embedded links
+- Attachments were lost
+- Users can *browse* but all discussions are locked to new comments
