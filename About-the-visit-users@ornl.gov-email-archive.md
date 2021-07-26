@@ -1,0 +1,8 @@
+- They will all appear as having been entered by the GitHub user who performed the import.
+- Refer to **Date** and **From** lines for original information
+- links may be bad
+- Referenes to attachments will be bad
+- Attachements didn't make it
+- Long bodies have been truncated to <20,000 characters
+- formatting lost
+- 
