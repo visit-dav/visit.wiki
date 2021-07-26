@@ -3,4 +3,4 @@
 - Long bodies were truncated to < 20,000 characters
 - Original message formatting was lost including embedded links
 - Attachments were lost
-- Users can *browse* but all discussions are locked to new comments
+- Content can be discovered, searched and browsed but all discussions are locked to new comments
