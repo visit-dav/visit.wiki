@@ -10,5 +10,5 @@ Be aware that the import process has some caveats...
 - Original message formatting was lost including any embedded links
 - Attachments were lost
 - Anything looking like it could have been a phone number was masked out
-   - In some cases, this can lead to unavoidable corruption of raw numerical data in a message body
+   - In some cases, this lead to unavoidable corruption of raw numerical data in a message body
 - Content here can be discovered from Google, searched and browsed but all discussions are locked to *new* comments
