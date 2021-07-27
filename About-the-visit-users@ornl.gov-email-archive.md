@@ -4,7 +4,7 @@ You may have followed a link from such a discussion to this page.
 
 Be aware that the import process has some caveats...
 
-- Every discussion (and follow-up comment) will appear to GitHib as having been entered on the date the import was done *and* by the GitHub user who did it.
+- Every discussion (and follow-up comment) will appear to GitHib as having been entered on the date the import was done *and* by the GitHub user who did the import.
    - Refer to **Date** and **From** lines (at the top of each post) for the *true* origination information.
 - Long message bodies were truncated to < 20,000 characters.
 - Original message formatting was lost including any embedded links.
