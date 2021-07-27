@@ -1,4 +1,5 @@
 - They will all appear as having been entered by the GitHub user who performed the import
+- Anything looking like it could have been a phone number was removed
 - Refer to **Date** and **From** lines for origination information
 - Long message bodies were truncated to < 20,000 characters
 - Original message formatting was lost including embedded links
