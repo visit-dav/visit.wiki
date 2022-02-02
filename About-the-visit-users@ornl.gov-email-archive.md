@@ -5,7 +5,7 @@ You may have followed a link from such a discussion to this page.
 ### Caveats about the import process
 
 - Although it might have been appropriate to import the email into a *Q&A type* of discussion, a challenge in so doing would have been to automate identifying *which reply*, if any, is considered the *answer*. That would require human intervention and we don't have the resources for that.
-- Every discussion (and follow-up comment) will appear to GitHib as having been entered on the date the import was done *and* by the GitHub user who did the import.
+- Every discussion (and follow-up comment) will appear to GitHub as having been entered on the date the import was done *and* by the GitHub user who did the import.
    - Refer to **Date** and **From** lines (at the top of each post) for the *true* origination information.
 - Each email *thread* defines a discussion (original post and replies).
 - Long message bodies were truncated to < 20,000 characters.
