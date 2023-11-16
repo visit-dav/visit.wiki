@@ -4,7 +4,10 @@ Currently, VisIt has a sort of built-in notion of one kind of ensemble; a time s
 
 More generally, however, ensembles are just collections of related results. The ''dependent variables'' of a simulation are the computed results while the ''independent variables'' represent the inputs to the simulation for which a given set of results are computed. So, the ''independent variables'' of a collection of related results kinda sorta defines an ''ensemble space'' or ''state space''.
 
-* A time series is a one-dimensional ''ensemble space''. It supports notions of extremums such as ''first'' and ''last'' and incrimentation such as ''next'' and ''previous'' or incrimentation by step size such as +=delta or -=delta.
+* A time series is a one-dimensional ''ensemble space''. It supports notions of extremums such as ''first'' and ''last'' and incrimentation such as ''next'' and ''previous'' or incrimentation by step size such as +=delta or -=delta (if the time series is uniform...which it rarely is in practice). Below we depict such a one dimensional ensemble space and 3 commonly used coordinate fields; numbering states by ''index'' starting from zero, numbering states by simulation ''time'' and number states by simulation ''cycle'' (iterations of the main solve loop in the simulation).
+
+<img src="https://github.com/visit-dav/visit/assets/5720676/58157abd-6d41-4873-a76e-04845374ac08" width="300">
+
 * An uncertainty qauntization (UQ) ensemble might be one in which two parameters, say ''thickness of copper (A)'' and ''initial velocity (B)'' are varied as the independent variables. This could be viewed as defining a 2-dimensional ''ensemble space''.
 ** If results are produced in such a way A is fixed and B is varied in the set {B0,B1,B2,…Bn} and then A is fixed at another value and B is varied by the same set of values, {B0,B1,B2,…Bn}, then the ''ensemble space'' would define a ''rectilinearly'' organized set of members of the ensemble. Given any member in such an ensemble, it would be natural to want to ''move'' to the ''next'' and ''previous'' members along either the A or B parameters. It is also natural to think of the 4 ''corners'' (extremums) of this ''ensemble space''. One might even reason its possible to ''interpolate'' between results
 
@@ -18,9 +21,9 @@ More generally, however, ensembles are just collections of related results. The 
 
 <img src="https://github.com/visit-dav/visit/assets/5720676/64e417a2-db97-4f32-8638-478933c6f892">
 
-* A debugging output from a unstructured adaptive meshing code might include intermediate refinement and coarsening steps that the code iterates through before it advances in time. So, for a given timestep, there is a sequnce of related refinement and coaresning outputs. It may be worthwhile to make it convenient to move from one timestep to the next but not from a refinement step at one timestep to a refinement step at another timestep.
+* A debugging output from a unstructured adaptive meshing code might include intermediate refinement and coarsening steps that the code iterates through before it advances in time. So, for a given timestep, there is a sequnce of related refinement and coaresning outputs (verticle steps in the figure below). It may be worthwhile to make it convenient to move from one timestep to the next (orange dots) and between refinements within the same timestep but not from a refinement step at one timestep to a refinement step at another timestep. The orange sequence of numbers indicates the final refinement result at each timestep and would be a common ''trajectory'' users would like to follow through the ensemble state space.
 
-[[Image:Ensemble amr2.png|300px|center]]
+<img src="https://github.com/visit-dav/visit/assets/5720676/15303144-c9a6-42d2-b0d3-bafe3b89e38b">
 
 * Another possibility is maybe a hiearchy of graph-like state-spaces. This case is different from the others in that its more like a graph of graphs. Navigation might involve ''first'' moving between the lettered super-states and then between the numbered sub-states ''inside'' of a given lettered super-state. This is kinda like the adaptive meshing case in that the super-states would be different time steps while the sub-states would be different refinement and coarsening steps. But, its a little more general in that '''both''' super-states and sub-states are organized more or less like a graph instead of a linear series of steps. This of course can still be represented by a single graph data structure, I think. But it suggests we have different kinds of edges. In this example we have inter-letter edges and inter-number edges. 
 
