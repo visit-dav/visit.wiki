@@ -13,4 +13,4 @@ most important tickets:
 
 exodus plugin - nickolai will provide an exodus 2 data file and see what happens in visit, iterate from there
 
-mark will share commit history/time history
+mark will share commit history/time history - https://github.com/visit-dav/visit/issues/238
