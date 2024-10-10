@@ -300,7 +300,7 @@ For example, for each domain and each material, the database plugin could inform
 
 Suppose we have the following arrangement of domains and materials.
 
-[[Image:materisls_and_domains.png|center|300px]]
+[[Image:images/materisls_and_domains.png|center|300px]]
 
 The database plugin could, optionally, for example as the result of a <tt>GetAuxiliaryData</tt> query, return a table of cross-intersections like so...
 
