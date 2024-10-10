@@ -300,7 +300,7 @@ For example, for each domain and each material, the database plugin could inform
 
 Suppose we have the following arrangement of domains and materials.
 
-[[Image:images/materisls_and_domains.png|center|300px]]
+[[https://raw.githubusercontent.com/wiki/visit-dav/visit/images/materials_and_domains.png]]
 
 The database plugin could, optionally, for example as the result of a <tt>GetAuxiliaryData</tt> query, return a table of cross-intersections like so...
 
@@ -425,5 +425,3 @@ In the current design, we expect to handle <tt>avtSubsets</tt> as an auxiliary d
 
 ==Phase 0 Implementation==
 Replace all internal infrastructure with the new subsetting machinery but externally (GUI, CLI, database plugins, etc.), nothing changes.
-
-[[Category: Advanced projects]]
